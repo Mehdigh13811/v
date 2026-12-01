@@ -45,6 +45,7 @@ jobs:
               '7e12a316c18322a66095af6404701691' => ['name' => 'Paris 5', 'flag' => '🇫🇷', 'country_fa' => 'فرانسه', 'country_en' => 'France', 'country_ru' => 'Франция', 'free' => false],
               'd604037ab01a04334c58f83f3e6fb022' => ['name' => 'Limburg', 'flag' => '🇩🇪', 'country_fa' => 'آلمان', 'country_en' => 'Germany', 'country_ru' => 'Германия', 'free' => false],
               '0bab23ed9c9d495b380deba981e1ae5b' => ['name' => 'Nurnberg', 'flag' => '🇩🇪', 'country_fa' => 'آلمان', 'country_en' => 'Germany', 'country_ru' => 'Германия', 'free' => false],
+              'f75e75f81ede3aa8c472c4aa4710d2d5' => ['name' => 'Nurnberg 4', 'flag' => '🇩🇪', 'country_fa' => 'آلمان', 'country_en' => 'Germany', 'country_ru' => 'Германия', 'free' => false],
               'ff4f5e5271dda705d21eb96030c78542' => ['name' => 'Riga', 'flag' => '🇱🇻', 'country_fa' => 'لتونی', 'country_en' => 'Latvia', 'country_ru' => 'Латвия', 'free' => false],
               '93ab5b85e1dc72c92e2e930d9d862da6' => ['name' => 'Amsterdam', 'flag' => '🇳🇱', 'country_fa' => 'هلند', 'country_en' => 'Netherlands', 'country_ru' => 'Нидерланды', 'free' => false],
               '76207c1dec9e7ebdcd6602c1efb4626e' => ['name' => 'Melissant', 'flag' => '🇳🇱', 'country_fa' => 'هلند', 'country_en' => 'Netherlands', 'country_ru' => 'Нидерланды', 'free' => false],
