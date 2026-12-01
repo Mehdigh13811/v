@@ -1,54 +1,36 @@
 {
-    "updated_at": "2026-11-30T18:12:55+00:00",
-    "count": 8,
+    "updated_at": "2026-12-01T13:56:46+00:00",
+    "count": 5,
     "servers": {
         "8e4aff22a236a0248110950e2bc004e3": {
             "name": "London 1",
             "flag": "🇬🇧",
             "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:06:30+00:00"
+            "checked_at": "2026-12-01T13:50:26+00:00"
         },
         "aa9b688d11f6f00f5e35df9432ab8787": {
             "name": "Toronto 6",
             "flag": "🇨🇦",
             "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:07:56+00:00"
-        },
-        "0bab23ed9c9d495b380deba981e1ae5b": {
-            "name": "Nurnberg",
-            "flag": "🇩🇪",
-            "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:08:59+00:00"
+            "checked_at": "2026-12-01T13:51:45+00:00"
         },
         "76207c1dec9e7ebdcd6602c1efb4626e": {
             "name": "Melissant",
             "flag": "🇳🇱",
             "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:09:26+00:00"
+            "checked_at": "2026-12-01T13:53:18+00:00"
         },
         "b2d5157151f6586e22caab5f45e6c5e6": {
             "name": "Atlanta 1",
             "flag": "🇺🇸",
             "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:10:34+00:00"
-        },
-        "cb91ece95a73ae0283ec3719ab759f90": {
-            "name": "Istanbul 8",
-            "flag": "🇹🇷",
-            "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:10:55+00:00"
-        },
-        "6b5a3c3e2b9b4e6b965a639f4664e446": {
-            "name": "Istanbul 3",
-            "flag": "🇹🇷",
-            "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:11:06+00:00"
+            "checked_at": "2026-12-01T13:54:23+00:00"
         },
         "06c17b62482f9a45c3bc3baee9eb9690": {
             "name": "Baku",
             "flag": "🇦🇿",
             "reason": "server_not_found",
-            "checked_at": "2026-11-30T18:11:17+00:00"
+            "checked_at": "2026-12-01T13:55:00+00:00"
         }
     }
 }
