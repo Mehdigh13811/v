@@ -1,42 +1,42 @@
 {
-    "updated_at": "2026-12-20T21:06:06+00:00",
+    "updated_at": "2026-12-21T03:47:50+00:00",
     "count": 6,
     "servers": {
         "8e4aff22a236a0248110950e2bc004e3": {
             "name": "London 1",
             "flag": "🇬🇧",
             "reason": "server_not_found",
-            "checked_at": "2026-12-20T20:59:44+00:00"
+            "checked_at": "2026-12-21T03:41:17+00:00"
         },
         "aa9b688d11f6f00f5e35df9432ab8787": {
             "name": "Toronto 6",
             "flag": "🇨🇦",
             "reason": "server_not_found",
-            "checked_at": "2026-12-20T21:01:05+00:00"
+            "checked_at": "2026-12-21T03:42:42+00:00"
         },
         "b2d5157151f6586e22caab5f45e6c5e6": {
             "name": "Atlanta 1",
             "flag": "🇺🇸",
             "reason": "server_not_found",
-            "checked_at": "2026-12-20T21:03:45+00:00"
+            "checked_at": "2026-12-21T03:45:27+00:00"
         },
         "cb91ece95a73ae0283ec3719ab759f90": {
             "name": "Istanbul 8",
             "flag": "🇹🇷",
             "reason": "server_not_found",
-            "checked_at": "2026-12-20T21:04:05+00:00"
+            "checked_at": "2026-12-21T03:45:47+00:00"
         },
         "6b5a3c3e2b9b4e6b965a639f4664e446": {
             "name": "Istanbul 3",
             "flag": "🇹🇷",
             "reason": "server_not_found",
-            "checked_at": "2026-12-20T21:04:14+00:00"
+            "checked_at": "2026-12-21T03:45:59+00:00"
         },
         "06c17b62482f9a45c3bc3baee9eb9690": {
             "name": "Baku",
             "flag": "🇦🇿",
             "reason": "server_not_found",
-            "checked_at": "2026-12-20T21:04:25+00:00"
+            "checked_at": "2026-12-21T03:46:10+00:00"
         }
     }
 }
